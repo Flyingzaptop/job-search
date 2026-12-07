@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-17",
+ "checked": "2026-12-07",
  "mailbox": "r3dflzp.ns@gmail.com + flyingzaptop@gmail.com",
  "applications": [
   {
@@ -7,27 +7,27 @@
    "role": "CAD Evaluation Engineer",
    "applied": "2026-10-22",
    "channel": "JustJoin.it",
-   "status": "reply",
-   "updated": "2026-11-02",
-   "note": "Takehome сдан 1.11 (ветка final/headless-grader), 2.11 подтвердили получение, ждём фидбек; 12.11 Denis напомнил"
+   "status": "rejected",
+   "updated": "2026-12-01",
+   "note": "Takehome сдан 1.11; отказ 1.12 (Valeriia); 2.12 Denis попросил фидбек, ответа нет"
   },
   {
    "company": "FOTC",
    "role": "Junior Cloud Support",
    "applied": "2026-10-22",
    "channel": "PeopleForce",
-   "status": "confirmed",
-   "updated": "2026-10-22",
-   "note": "CV получено"
+   "status": "interview",
+   "updated": "2026-12-01",
+   "note": "1.12 shortlist; Google Meet 2.12 11:00 забронирован; результат в почте пока нет"
   },
   {
    "company": "Smith+Nephew",
    "role": "IT Service Desk Level 1 Intern",
    "applied": "2026-10-22",
    "channel": "Workday",
-   "status": "confirmed",
-   "updated": "2026-10-22",
-   "note": "Рассматривают"
+   "status": "rejected",
+   "updated": "2026-11-27",
+   "note": "Отказ 27.11 (Workday)"
   },
   {
    "company": "Centrum Usług Informatycznych Wrocław",
@@ -225,18 +225,18 @@
    "role": "Automation & Control Systems Intern",
    "applied": "2026-10-24",
    "channel": "SuccessFactors",
-   "status": "interview",
-   "updated": "2026-11-06",
-   "note": "Очная встреча 6.11 10:30 (Nysa), с руководителем отдела; результата в почте пока нет"
+   "status": "rejected",
+   "updated": "2026-11-25",
+   "note": "Очная встреча 6.11 (Nysa); отказ 25.11 (письмо K. Żak), формально 30.11 из SuccessFactors"
   },
   {
    "company": "Hewlett Packard Enterprise",
    "role": "Services Supply Chain Finance Intern",
    "applied": "2026-10-24",
    "channel": "Workday",
-   "status": "action",
-   "updated": "2026-10-24",
-   "note": "НУЖНО ДЕЙСТВИЕ: HPE просит войти в Career Portal и завершить недостающее задание, иначе заявка неполная"
+   "status": "rejected",
+   "updated": "2026-12-03",
+   "note": "Отказ 3.12 (Workday)"
   },
   {
    "company": "Fortive (Fluke)",
