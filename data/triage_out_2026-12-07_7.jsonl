@@ -1,0 +1,86 @@
+{"id": "justjoin:link-group-junior-react-developer-warszawa-javascript-82f0c12e", "triage": "keep", "reason": "remote junior dev role in tech field"}
+{"id": "justjoin:link-group-1-linia-wsparcia-it-junior--gdansk-support-e0515da2", "triage": "keep", "reason": "hybrid junior IT support, Poland"}
+{"id": "justjoin:link-group-junior-net-developer-warszawa-net-4ff832c6", "triage": "keep", "reason": "remote junior .NET role"}
+{"id": "justjoin:link-group-junior-data-engineer-warszawa-data-9cad2c6b", "triage": "keep", "reason": "junior data engineer, up to 3 yrs"}
+{"id": "justjoin:link-group-junior-java-developer-warszawa-java-4082fd0e", "triage": "keep", "reason": "remote junior Java role"}
+{"id": "justjoin:link-group-junior-angular-developer-warszawa-javascript-f9aa22e5", "triage": "keep", "reason": "remote junior Angular role"}
+{"id": "justjoin:link-group-junior-python-developer-warszawa-python-25c72b8a", "triage": "keep", "reason": "remote junior Python role"}
+{"id": "justjoin:epam-systems-data-analytics-engineering-trainee-warsaw-analytics-f6d1e807", "triage": "keep", "reason": "remote data analytics trainee"}
+{"id": "justjoin:warner-bros-discovery-specjalista-ka-ds-ewidencji-zasobow-w-dziale-techniki-warszawa-admin-5d308247", "triage": "drop", "reason": "onsite admin role in Warsaw, no remote, non-technical"}
+{"id": "justjoin:emagine-polska-consultant-technique-junior-azure-devops-h-f--paryz-devops", "triage": "drop", "reason": "onsite in Paris, French required"}
+{"id": "justjoin:infoplus-technologies-java-developer-support-engineer-with-italian-warszawa-java", "triage": "drop", "reason": "Italian required, 3-5 yrs, B2B"}
+{"id": "justjoin:asseco-poland-s-a--mlodszy-tester-oprogramowania-m-k-os--warszawa-testing", "triage": "keep", "reason": "hybrid junior tester in Warsaw"}
+{"id": "justjoin:itds-junior-pmo-it-support-specialist-krakow-support", "triage": "keep", "reason": "hybrid junior IT support/PMO in Krakow"}
+{"id": "justjoin:rits-junior-python-developer-lodz-python", "triage": "drop", "reason": "B2B contract only"}
+{"id": "justjoin:hcltech-customer-service-support-specialist-with-swedish-english-krakow-support", "triage": "drop", "reason": "Swedish required, customer service"}
+{"id": "justjoin:upvanta-sp-z-o-o--junior-change-management-specialist-junior-change-communication-specialist-warszawa-pm", "triage": "drop", "reason": "non-technical change management"}
+{"id": "justjoin:capgemini-intern-application-consultant-with-german--warszawa-support", "triage": "drop", "reason": "German required, intern in Germany-tied role"}
+{"id": "justjoin:epam-systems--net-trainee-katowice-net-84d6f1be", "triage": "keep", "reason": "remote .NET trainee program"}
+{"id": "justjoin:epam-systems-automated-testing-in-javascript-trainee-krakow-testing-8f18d0c8", "triage": "keep", "reason": "remote JS test automation trainee"}
+{"id": "justjoin:jit-team-junior-infrastructure-engineer-wroclaw-admin-8112febf", "triage": "drop", "reason": "B2B only"}
+{"id": "justjoin:kontomatik-sp-z-o-o--technical-support-engineer-l1-l2--warszawa-support-e33e8277", "triage": "drop", "reason": "B2B only, Polish residency"}
+{"id": "justjoin:nesc-junior-sap-mm-consultant-poznan-erp-1b534574", "triage": "drop", "reason": "B2B only"}
+{"id": "justjoin:tqlo-sp-z-o-o--junior-project-coordinator-warszawa-pm", "triage": "drop", "reason": "non-technical PM role, mandate/hybrid"}
+{"id": "justjoin:capgemini-intern-ux-ui-designer-with-german--poznan-ux", "triage": "drop", "reason": "German required, UX design"}
+{"id": "justjoin:yango-sp-z-o-o--mlodszy-technik-wsparcia-it-k-m-n---do-przyuczenia-warszawa-admin", "triage": "drop", "reason": "onsite full-time in Warsaw, no remote"}
+{"id": "justjoin:tqlo-sp-z-o-o--junior-data-engineer-airflow-snowflake--warszawa-data-c888b623", "triage": "drop", "reason": "B2B contract only"}
+{"id": "justjoin:tqlo-sp-z-o-o--junior-it-project-specialist-warszawa-pm-d2fc8a55", "triage": "drop", "reason": "onsite B2B PM role"}
+{"id": "justjoin:astek-polska-junior-tester-manualny-bankowosc-lodz-lodzkie--testing-05ffc2dd", "triage": "keep", "reason": "hybrid junior manual tester, Lodz"}
+{"id": "justjoin:emagine-polska-dessinateur-trice-autocad-leuze-en-hainaut-other-7a2e6616", "triage": "drop", "reason": "onsite in Belgium, non-PL"}
+{"id": "justjoin:emagine-polska-junior-ot-technical-analyst---siemens-umc-lisbon-other", "triage": "drop", "reason": "remote restricted to Portugal"}
+{"id": "justjoin:9livesdata-c-engineer-warszawa-c", "triage": "drop", "reason": "B2B contract only"}
+{"id": "justjoin:astek-polska-mlodszy-koordynator-ds-cyberbezpieczenstwa-i-testow-k-m--warszawa-mazowieckie--testing", "triage": "keep", "reason": "hybrid junior cyber/test coordinator, Warsaw"}
+{"id": "justjoin:optiveum-test-coordinator-warszawa-testing", "triage": "keep", "reason": "hybrid test coordination, Gdansk/Warsaw"}
+{"id": "justjoin:algoteque-services-devops-system-administrator---junior-regular-wroclaw-admin", "triage": "drop", "reason": "B2B only"}
+{"id": "justjoin:codeyourbrand-ai-product-builder-warszawa-ai", "triage": "keep", "reason": "hybrid AI product builder role, Warsaw"}
+{"id": "remoteok:1138561", "triage": "drop", "reason": "non-technical marketing, Ukraine-restricted"}
+{"id": "smartrecruiters:744000165757299", "triage": "drop", "reason": "non-technical compliance intern"}
+{"id": "smartrecruiters:744000164044029", "triage": "drop", "reason": "non-technical HR role, onsite in Lozienica, Poland, no remote"}
+{"id": "smartrecruiters:744000163687219", "triage": "drop", "reason": "non-technical marketing role"}
+{"id": "smartrecruiters:744000163390149", "triage": "drop", "reason": "onsite in Goleniow, non-target city, non-technical"}
+{"id": "smartrecruiters:744000128685019", "triage": "drop", "reason": "legal trainee, non-technical"}
+{"id": "smartrecruiters:744000165166769", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000165165199", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000164981395", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000164796697", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000164790439", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000164590420", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000164562040", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000164515755", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000164051902", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000163995124", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000163876010", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000163872029", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000163863339", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000163821279", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000163821019", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000163673129", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000163620280", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000163456519", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000163232629", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000162480485", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000162308069", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000162058949", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000161505201", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000161503949", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000161504420", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000161506088", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000161505377", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000161504708", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000161504269", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000161053719", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000160859365", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000160147097", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000159618709", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000158491032", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000158262002", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000155976242", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000152909910", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000149868802", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000148447389", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000145724319", "triage": "drop", "reason": "onsite/hybrid in Germany, German-market role"}
+{"id": "smartrecruiters:744000159655699", "triage": "drop", "reason": "onsite in Prague, Czech language"}
+{"id": "smartrecruiters:744000156293090", "triage": "drop", "reason": "onsite in Czech Republic"}
+{"id": "smartrecruiters:744000151608624", "triage": "drop", "reason": "onsite in Prague, Czech language"}
+{"id": "smartrecruiters:744000145901569", "triage": "drop", "reason": "onsite in Prague, Czech language"}
+{"id": "smartrecruiters:744000143057584", "triage": "drop", "reason": "onsite in Czech Republic, mechanic, not target"}

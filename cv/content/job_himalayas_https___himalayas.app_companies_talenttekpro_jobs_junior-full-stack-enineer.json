@@ -1,0 +1,142 @@
+{
+ "file": "Denis_Gruszkiewicz_CV_TalentTekPro_Fullstack_EN.pdf",
+ "title": "Denis Gruszkiewicz - CV TalentTekPro Junior Full-stack EN",
+ "max_pages": 2,
+ "blocks": [
+  [
+   "name",
+   "Denis Gruszkiewicz"
+  ],
+  [
+   "role",
+   "Junior Full-stack Developer | React, TypeScript, Node.js, Django, testing and CI"
+  ],
+  [
+   "contact",
+   "Wrocław | +48 511 592 887 | r3dflzp.ns@gmail.com"
+  ],
+  [
+   "contact",
+   "github.com/Flyingzaptop | antillia.tech"
+  ],
+  [
+   "section",
+   "PROFILE"
+  ],
+  [
+   "body",
+   "Junior IT professional with over a year of hands-on work at a hospital IT department, where I reproduce reported errors, test application scenarios and build internal tools. In personal projects I build full-stack web applications: LabFlow (Django REST Framework, React/TypeScript, PostgreSQL, roles, audit log) and JobHunter (Node.js, React/TypeScript dashboard, PostgreSQL, Playwright), with automated tests in GitHub Actions CI. I write clean code with Git, work in English and am happy to work remotely."
+  ],
+  [
+   "section",
+   "RELEVANT SKILLS"
+  ],
+  [
+   "bullet",
+   "Front-end: React and TypeScript (LabFlow with Vite; JobHunter dashboard), JavaScript; Vitest frontend tests."
+  ],
+  [
+   "bullet",
+   "Back-end: Node.js (JobHunter) and Python with Django REST Framework (LabFlow), REST/OpenAPI, authentication, role-based permissions, audit logging."
+  ],
+  [
+   "bullet",
+   "Data: PostgreSQL/SQLite, basic SQL, SQL migrations."
+  ],
+  [
+   "bullet",
+   "Testing and CI: automated tests in personal projects (Node tests, Vitest, pytest, CTest) run in GitHub Actions; Playwright browser automation; Git/GitHub."
+  ],
+  [
+   "bullet",
+   "Support and debugging: reproducing reported errors, testing fixes, explaining solutions to users; basic Linux and networking."
+  ],
+  [
+   "section",
+   "PROFESSIONAL EXPERIENCE"
+  ],
+  [
+   "title",
+   "Junior IT Administrator | ZOZ w Bolesławcu | 06.2025 - present"
+  ],
+  [
+   "bullet",
+   "Provide day-to-day technical support to hospital staff and diagnose hardware, operating system and application issues."
+  ],
+  [
+   "bullet",
+   "Configure workstations and network devices, connect switches and LAN cabling, and investigate connectivity problems."
+  ],
+  [
+   "bullet",
+   "Analyse user needs, reproduce reported errors and test application scenarios and fixes."
+  ],
+  [
+   "bullet",
+   "Develop internal tools for repetitive tasks; part of the team that built an employee-management and scheduling system (one project, handed over); separately built the LabFlow laboratory application."
+  ],
+  [
+   "section",
+   "SELECTED PROJECTS"
+  ],
+  [
+   "title",
+   "LabFlow - full-stack workflow application | Django, React, TypeScript"
+  ],
+  [
+   "body",
+   "Laboratory workflow demo (fictitious data): React/TypeScript front end, Django REST Framework API with OpenAPI, PostgreSQL/SQLite, user roles and server-side permissions, validation and audit history; backend tests and Vitest frontend tests; Windows/Ubuntu setup and recovery documentation."
+  ],
+  [
+   "title",
+   "JobHunter - workflow automation | Node.js, React, PostgreSQL"
+  ],
+  [
+   "body",
+   "Personal platform with a Node.js backend, PostgreSQL, n8n workflows, local LLM services, Playwright browser automation and a React/TypeScript dashboard; schema validation, automated tests and GitHub Actions CI."
+  ],
+  [
+   "section",
+   "EDUCATION"
+  ],
+  [
+   "title",
+   "WSB Merito we Wrocławiu | 03.2026 - present"
+  ],
+  [
+   "body",
+   "Network, systems and IT security engineering; part-time engineering studies, second semester."
+  ],
+  [
+   "title",
+   "Politechnika Wrocławska | 10.2022 - present"
+  ],
+  [
+   "body",
+   "Higher education, engineering studies in progress: Robotics and Process Automation. Five of seven semesters completed."
+  ],
+  [
+   "section",
+   "LANGUAGES AND AVAILABILITY"
+  ],
+  [
+   "body",
+   "Polish - advanced; English - advanced / technical; Ukrainian and Russian - native. IT Step Python AI course, 02.2024 - 12.2024. Category B driving licence."
+  ],
+  [
+   "body",
+   "Seeking flexible working hours. From March 2027: available onsite in Wrocław up to 1–2 days per week, with remaining work remote. Open to part-time arrangements; start date by agreement."
+  ]
+ ],
+ "must_contain": [
+  "React",
+  "1–2 days"
+ ],
+ "must_not_contain": [
+  "Greenbrier",
+  "StoryGold",
+  "DRACO",
+  "FOTC",
+  "Windows Server"
+ ]
+}

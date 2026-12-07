@@ -21,8 +21,11 @@ OUT = ROOT / "cv" / "out"
 EMAIL = "r3dflzp.ns@gmail.com"
 # Liberation Sans is metric-compatible with Arial, which the original Windows build used.
 FONTS = Path("/usr/share/fonts/truetype/liberation")
-pdfmetrics.registerFont(TTFont("CV", str(FONTS / "LiberationSans-Regular.ttf")))
-pdfmetrics.registerFont(TTFont("CVB", str(FONTS / "LiberationSans-Bold.ttf")))
+REG, BOLD = FONTS / "LiberationSans-Regular.ttf", FONTS / "LiberationSans-Bold.ttf"
+if not REG.exists():  # Windows: use Arial itself
+    REG, BOLD = Path("C:/Windows/Fonts/arial.ttf"), Path("C:/Windows/Fonts/arialbd.ttf")
+pdfmetrics.registerFont(TTFont("CV", str(REG)))
+pdfmetrics.registerFont(TTFont("CVB", str(BOLD)))
 
 STYLES = {}
 for kind, font, size, leading, before, after in [

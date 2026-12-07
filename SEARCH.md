@@ -15,7 +15,7 @@
 - `tools/search/sources.json` — ≥100 источников. `tools/search/keywords.json` — ключевые слова.
 - Исключения: `tracker/applications.json` + `PROFILE.md` («Уже подготовлено / подано») + уже оценённые id в `data/scored_*.jsonl`.
 
-- Отметки кнопкой «Подался»: `ArtifactData query` трекера (https://claude.ai/artifact/8B7ApFD1p6cHC6uDTDNYM5), коллекция `status`,
+- Отметки кнопкой «Подался»: `ArtifactData query` трекера (https://claude.ai/artifact/2MKgTfB1JnnHxaPae9G4oi), коллекция `status`,
   `status == "applied"` → добавить в `tracker/applications.json` (status `confirmed`, note «Отмечено кнопкой «Подался»», url)
   и в `data/exclusions.json` (`company`, `role`, why `applied (button)`).
 

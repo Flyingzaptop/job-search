@@ -1,0 +1,87 @@
+{"id": "himalayas:https://himalayas.app/companies/proarch/jobs/cybersecurity-intern-security-consulting", "triage": "drop", "reason": "US-based remote only"}
+{"id": "himalayas:https://himalayas.app/companies/golden-hippo/jobs/legal-intern-contracts-spring-2027", "triage": "drop", "reason": "non-technical legal intern, US remote"}
+{"id": "himalayas:https://himalayas.app/companies/davita-kidney-care/jobs/intern-dietitian", "triage": "drop", "reason": "non-technical dietitian role, US"}
+{"id": "himalayas:https://himalayas.app/companies/multiplier/jobs/communications-intern", "triage": "drop", "reason": "non-technical communications role, US remote"}
+{"id": "himalayas:https://himalayas.app/companies/electric-power-engineers/jobs/cybersecurity-intern", "triage": "drop", "reason": "US-only remote (location US)"}
+{"id": "himalayas:https://himalayas.app/companies/alliance-for-justice/jobs/2027-summer-legal-intern-bolder-advocacy", "triage": "drop", "reason": "non-technical legal intern, US"}
+{"id": "himalayas:https://himalayas.app/companies/clera/jobs/sales-intern-italian", "triage": "drop", "reason": "non-technical sales, Italian language, DACH focus"}
+{"id": "himalayas:https://himalayas.app/companies/create-music-group/jobs/business-and-legal-affairs-intern", "triage": "drop", "reason": "non-technical legal/business affairs intern, US"}
+{"id": "himalayas:https://himalayas.app/companies/lifelancer/jobs/information-technology-development-program-internship", "triage": "drop", "reason": "US-based remote only"}
+{"id": "himalayas:https://himalayas.app/companies/aarp/jobs/volunteer-outreach-and-engagement-intern", "triage": "drop", "reason": "non-technical outreach role, US-only"}
+{"id": "himalayas:https://himalayas.app/companies/lifelancer/jobs/mba-intern-commercial-leadership-program-summer-2027", "triage": "drop", "reason": "non-technical MBA commercial program, US"}
+{"id": "jobicy:159374", "triage": "keep", "reason": "remote anywhere, Python SDK engineering"}
+{"id": "jobicy:159370", "triage": "drop", "reason": "FinOps, prior experience required, finance-leaning"}
+{"id": "jobicy:167667", "triage": "drop", "reason": "production GKE/Pulumi experience required"}
+{"id": "jobicy:167554", "triage": "drop", "reason": "5+ years, freelancer/B2B only"}
+{"id": "jobicy:158954", "triage": "keep", "reason": "remote EMEA, Python engineering, no seniority stated"}
+{"id": "jobicy:158952", "triage": "keep", "reason": "remote EMEA, Python commercial systems"}
+{"id": "jobicy:149988", "triage": "keep", "reason": "remote EMEA, Kafka data infra, junior-to-senior"}
+{"id": "jobicy:149972", "triage": "keep", "reason": "remote EMEA/Americas, Ceph storage engineering"}
+{"id": "jobicy:158715", "triage": "keep", "reason": "remote, CET zone, open to Poland, data analytics"}
+{"id": "jobicy:164887", "triage": "drop", "reason": "4+ years required"}
+{"id": "jobicy:165136", "triage": "drop", "reason": "7+ years required"}
+{"id": "jobicy:165131", "triage": "keep", "reason": "remote anywhere, Python and K8s"}
+{"id": "jobicy:165128", "triage": "keep", "reason": "globally remote, cloud sustaining engineering"}
+{"id": "jobicy:167714", "triage": "drop", "reason": "3+ years required"}
+{"id": "jobicy:159096", "triage": "drop", "reason": "Germany-based, experience required"}
+{"id": "jobicy:165129", "triage": "keep", "reason": "remote anywhere, deployment tooling, no years stated"}
+{"id": "jobicy:154244", "triage": "drop", "reason": "restricted to Canada/UK/USA"}
+{"id": "jobicy:159380", "triage": "drop", "reason": "3+ years required"}
+{"id": "jobicy:159366", "triage": "drop", "reason": "5+ years required"}
+{"id": "jobicy:167767", "triage": "keep", "reason": "remote Europe, system engineering, no years stated"}
+{"id": "jobicy:152401", "triage": "drop", "reason": "contractor roles, 2+ years, select countries"}
+{"id": "jobicy:158800", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158798", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158794", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158734", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158808", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158807", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158806", "triage": "keep", "reason": "remote, Ukrainian AI trainer based in Poland (weak fit)"}
+{"id": "jobicy:158805", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158804", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158803", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158802", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158801", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158809", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158788", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158787", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158784", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158797", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158796", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158795", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158793", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158792", "triage": "keep", "reason": "remote, Polish AI trainer based in Poland (weak fit)"}
+{"id": "jobicy:158791", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158790", "triage": "drop", "reason": "Norwegian language required"}
+{"id": "jobicy:158789", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158799", "triage": "drop", "reason": "native English, based in Asia"}
+{"id": "jobicy:158743", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158741", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158739", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158737", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158726", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:158731", "triage": "drop", "reason": "non-PL/EN language or based outside Poland"}
+{"id": "jobicy:165134", "triage": "drop", "reason": "5 years required"}
+{"id": "jobicy:152333", "triage": "drop", "reason": "contractor roles, 2+ years"}
+{"id": "jobicy:158523", "triage": "keep", "reason": "remote Europe, tech support, no years stated"}
+{"id": "jobicy:158321", "triage": "drop", "reason": "native English, UK-based only"}
+{"id": "jobicy:167803", "triage": "drop", "reason": "5+ years required"}
+{"id": "jobicy:167800", "triage": "keep", "reason": "remote Europe, full-stack, no years stated"}
+{"id": "justjoin:mettler-toledo-junior-global-service-desk-analyst-with-german-all-genders--warszawa-support", "triage": "drop", "reason": "German language required"}
+{"id": "justjoin:scalo-manual-tester-warszawa-testing-f248d852", "triage": "keep", "reason": "hybrid Warszawa, manual tester, PL/EN"}
+{"id": "justjoin:antdata-junior-data-engineer-poznan-data", "triage": "drop", "reason": "B2B contract only"}
+{"id": "justjoin:edge-one-solutions-sp-z-o-o-application-administrator-integrator-junior-branza-bankowa-wroclaw-devops", "triage": "keep", "reason": "hybrid Wroclaw, junior application administrator"}
+{"id": "justjoin:netcompany-poland-junior-operations-engineer---endpoint-management-f-m--warszawa-security", "triage": "drop", "reason": "fully onsite Warszawa, no hybrid"}
+{"id": "justjoin:posnet-polska-s-a--junior-backend-developer-k-m--lublin-javascript", "triage": "drop", "reason": "fully onsite Lublin, no hybrid"}
+{"id": "justjoin:spyrosoft-junior-change-management-support-specialist-warszawa-pm", "triage": "drop", "reason": "non-technical change management, part-time"}
+{"id": "justjoin:eurocash-s-a--junior-data-engineer-azure-sap--komorniki-data", "triage": "keep", "reason": "remote, junior data engineer Azure/SAP"}
+{"id": "justjoin:antykwariat-i-ksiegarnia-tezeusz-junior-business-analyst-krakow-analytics", "triage": "drop", "reason": "non-technical business analyst, onsite Krakow"}
+{"id": "justjoin:safesqr-junior-cybersecurity-consultant-warszawa-security-f001cbd4", "triage": "keep", "reason": "hybrid Warszawa, junior cybersecurity, employment contract"}
+{"id": "justjoin:silky-coders-staz-w-dziale-helpdesk-local-support-krakow-support", "triage": "drop", "reason": "onsite Krakow/Pruszcz, no hybrid"}
+{"id": "justjoin:emagine-polska-network-operations-engineer---palo-alto-firewalls-and-network-pune-admin", "triage": "drop", "reason": "onsite-type role in Pune, India"}
+{"id": "justjoin:andersen-junior-embedded-engineer-monachium-c", "triage": "drop", "reason": "2+ years embedded C, Bavaria"}
+{"id": "justjoin:dcg-junior-firmware-engineer-gdansk-c", "triage": "keep", "reason": "hybrid Gdansk, junior firmware engineer"}
+{"id": "justjoin:payback-staz-w-dziale-analityki-warszawa-analytics", "triage": "keep", "reason": "hybrid Warszawa, analytics internship, student"}
+{"id": "justjoin:graphcore-cloud-software-engineering-intern-gdansk-go", "triage": "keep", "reason": "hybrid Gdansk, cloud software internship"}
+{"id": "justjoin:kpmg-consultant-junior-consultant---ryzyko-kredytowe-warszawa-analytics", "triage": "drop", "reason": "credit risk/finance consulting, not tech"}
+{"id": "justjoin:netformers-spolka-z-ograniczona-odpowiedzialnoscia-junior-implementation-engineer-mlodszy-inzynier-wdrozeniowy--warszawa-admin", "triage": "drop", "reason": "B2B cooperation only"}
